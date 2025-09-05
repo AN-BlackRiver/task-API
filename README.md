@@ -10,7 +10,7 @@
 - `composer install`
 -  переименовать `env.example` в `.env`
 - `php artisan key:generate`
-- `php artisan migrate --seed` - для загрузки в БД тестовых данных
+- `php artisan migrate --seed` - для загрузки в БД тестовых данных (Нужно подвердить создание базы данных SQLite или создать файл `database.sqlite` в папке database)
 - `php artisan serve`
 
 - Коллекция запросов лежит в файле `Tasks.postman_collection.json`
