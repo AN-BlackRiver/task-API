@@ -11,8 +11,7 @@
 -  переименовать `env.example` в `.env`
 - `php artisan key:generate`
 - `php artisan migrate --seed` - для загрузки в БД тестовых данных
-- `php artisan serve` 
-
+- `php artisan serve`
 
 - Коллекция запросов лежит в файле `Tasks.postman_collection.json`
 
